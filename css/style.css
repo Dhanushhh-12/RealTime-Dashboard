@@ -1,0 +1,17 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+.list {
+    margin-left: 450px;
+    margin-top: 100px;
+    color: #3121ac;
+}
+.form {
+    margin-left: 400px;
+    font-size: 20px;
+}
+.btt {
+    font-size: 20px;
+}

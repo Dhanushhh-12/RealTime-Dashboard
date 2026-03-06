@@ -1,0 +1,108 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #e6eef8;
+}
+
+.hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.metric-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  padding: 12px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.metric-card:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.4); }
+.metric-top { display:flex; justify-content:space-between; align-items:center }
+.metric-title { font-size:0.95rem; color:#9fb0d9 }
+.metric-value { font-size:1.35rem; font-weight:700 }
+.metric-bottom { display:flex; justify-content:space-between; align-items:center; margin-top:8px }
+.metric-meta { font-size:0.85rem; color:#a8bddc }
+
+.devices-card { margin-top:18px; background:rgba(255,255,255,0.02); padding:12px; border-radius:10px }
+.devices-header { display:flex; justify-content:space-between; align-items:center }
+.devices-table { width:100%; border-collapse:collapse; margin-top:8px }
+.devices-table th, .devices-table td { text-align:left; padding:8px 10px; border-bottom:1px solid rgba(255,255,255,0.03) }
+.row-actions button { margin-right:6px }
+.device-expansion td { background:rgba(255,255,255,0.01) }
+
+@media (max-width: 900px) {
+  .hero-metrics { grid-template-columns: repeat(2,1fr) }
+}
+@media (max-width: 480px) {
+  .hero-metrics { grid-template-columns: 1fr }
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
